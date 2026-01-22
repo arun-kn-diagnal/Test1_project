@@ -1,6 +1,6 @@
 import "./Footer.css"
 
-import { FacebookIcon,InstagramIcon,LinkedinIcon } from "lucide-react";
+import { FaLinkedinIn,FaFacebookF,FaInstagram } from "react-icons/fa";
 const Footer = () => {
   const curDate = new Date();
   return (
@@ -10,13 +10,13 @@ const Footer = () => {
 
         <div className="socials-footer">
           <button className="icons-footer">
-<FacebookIcon ></FacebookIcon>
+<FaFacebookF ></FaFacebookF>
           </button>
           <button className="icons-footer">
-          <InstagramIcon></InstagramIcon>
+          <FaInstagram></FaInstagram>
           </button>
           <button className="icons-footer">
-          <LinkedinIcon></LinkedinIcon>
+          <FaLinkedinIn></FaLinkedinIn>
           </button>
         </div>
        </div>

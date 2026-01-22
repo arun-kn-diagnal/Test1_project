@@ -7,13 +7,12 @@ import "./movieDetail.css"
 import SimilarMovieList from '../MovieListings/SimilarMovieList'
 import { Flex, Rate } from 'antd';
 import type { RateProps } from 'antd';
-import { lazy } from "react";
-const CastList = lazy(() => import('../CastList/Castlisting'))
 
-const Testimony = lazy(() => import('../../components/Review/Review'))
 
-const Photo = lazy(() => import('../../components/Photos/Photo'))
 
+import CastList from '../CastList/Castlisting';
+import Testimony from "../../components/Review/Review";
+import Photo from '../../components/Photos/Photo';
 const MovieDetail = () => {
     const { id } = useParams();
     const [movie, setMoiveis] = useState<any>();

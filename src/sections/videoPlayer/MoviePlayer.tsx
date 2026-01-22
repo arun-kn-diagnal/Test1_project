@@ -1,9 +1,7 @@
 import { useParams } from "react-router-dom"
-import { lazy } from "react"
 import Videojs from "../../components/videoPlayer/video-js"
 import SimilarMovieList from "../MovieListings/SimilarMovieList"
-const MovieListings = lazy(() => import('../MovieListings/MovieListings'))
-
+import MovieListings from "../MovieListings/MovieListings"
 
 import "./MoviePlayer.css"
 const MoviePlayer = () => {

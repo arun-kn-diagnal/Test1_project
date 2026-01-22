@@ -1,6 +1,6 @@
 
-import { lazy, useEffect, useState } from 'react';
-const Cards = lazy(() => import("../../components/MovieCard/cards"))
+import { useEffect, useState } from 'react';
+import  Cards from "../../components/MovieCard/cards"
 
 import axios from "axios";
 import { type movieCard } from '../../types/types';
@@ -15,6 +15,8 @@ function Landing() {
     const { Search } = Input
     const [movies, setMoiveis] = useState<any[] | null>(null);
     const [data, setData] = useState<string>("lego");
+
+    console.log("Search Page")
 
     const options = {
         method: 'GET',

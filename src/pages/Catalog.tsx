@@ -1,9 +1,10 @@
+import { useState } from 'react'
 
-import { lazy, useState } from 'react';
-const TopRated = lazy(() => import('../sections/MovieListings/TopRated'))
+import TopRated from "../sections/MovieListings/TopRated";
+import MovieListings from "../sections/MovieListings/MovieListings";
+import CarouselSection from "../sections/Carousel/CarouselSection";
 
-const MovieListings = lazy(() => import('../sections/MovieListings/MovieListings'))
-const CarouselSection = lazy(() => import('../sections/Carousel/CarouselSection'))
+console.log("Catalog Page")
 
 function Landing() {
     const [banner,setBanner]= useState("none");

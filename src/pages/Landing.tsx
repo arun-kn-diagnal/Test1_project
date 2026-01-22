@@ -1,9 +1,8 @@
 
-import { lazy } from 'react';
-const TopRated = lazy(() => import('../sections/MovieListings/TopRated'))
-const FaQ = lazy(() => import('../sections/FaQ/FaQ'))
-const Hero = lazy(() => import('../sections/Hero/Hero'))
-
+import Hero from "../sections/Hero/Hero"
+import TopRated from "../sections/MovieListings/TopRated"
+import FaQ from "../sections/FaQ/FaQ"
+console.log("Landing Page")
 function Landing(){
    
         return (

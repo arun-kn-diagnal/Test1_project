@@ -1,6 +1,7 @@
 import "./PageNotFound.css"
 import { Link } from "react-router-dom"
 export const PageNotFound = () => {
+console.log("Not found Page")
 
   return (
     <div className="notfound-main">
