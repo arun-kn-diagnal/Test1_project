@@ -12,14 +12,14 @@ import MoviePlayer from './sections/videoPlayer/MoviePlayer'
 import SignUp from './sections/SIgn/SignUp'
 import Signin from './sections/SIgn/Signin'
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { PageNotFound } from './pages/notFound/PageNotFound';
 import './App.css'
 
 function Router() {
     return (
         <>
-            <BrowserRouter>
+            <HashRouter>
                 <Headers />
                 <Routes>
                     <Route path="/" element={
@@ -49,7 +49,7 @@ function Router() {
                     />
                     <Route path='/Search' element={<Search />} />
                 </Routes>
-            </BrowserRouter>
+            </HashRouter>
             <Footer />
         </>
     )

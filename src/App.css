@@ -16,6 +16,9 @@
     display: none;
 }
 
+/* .focusedItem{
+    border: 10px solid pink;
+} */
 .body {
     padding: 20px;
     display: flex;
